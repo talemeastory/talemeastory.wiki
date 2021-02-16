@@ -1,1 +1,1 @@
-Welcome to the talemeastory wiki! Tse
+Welcome to the talemeastory wiki! Tsef
