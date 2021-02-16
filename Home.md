@@ -1,1 +1,1 @@
-Welcome to the talemeastory wiki! Tsefggffd
+Welcome to the talemeastory wiki!
